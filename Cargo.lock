@@ -79,9 +79,9 @@ dependencies = [
 
 [[package]]
 name = "cooklang-find"
-version = "0.12.2"
+version = "0.13.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "17ad805a1f78cea5e6f49c5a2bbd59b70ee6ab48c43fe8dd7fa4401a89d9ddf8"
+checksum = "77a75a2e284c947ef82603ab1389566a1d8524551f3e1f0c45a19c7a9935dd56"
 dependencies = [
  "camino",
  "glob",
